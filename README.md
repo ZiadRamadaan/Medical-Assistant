@@ -34,7 +34,6 @@ uvicorn api:app --port 8000       # start the API
 streamlit run app.py              # in a second terminal
 ```
 
-**On Kaggle:** import the notebook from `notebooks/`, add the dataset, enable GPU and Internet, then Run All.
 
 ## Project structure
 | File | Purpose |
