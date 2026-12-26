@@ -26,7 +26,6 @@ Retrieval over 34,726 indexed chunks, tested with 8 in-scope and 2 out-of-scope 
 | Smallest distance, out-of-scope | 0.82 |
 
 ## Run it
-Download [MedQuAD](https://www.kaggle.com/datasets/gpreda/medquad) and put `medquad.csv` in `data/`.
 
 ```bash
 pip install -r requirements.txt
